@@ -32,5 +32,5 @@ This is a short (\~400 word) piece on why AI governance tends to fail from a lac
 
 ## Contact
 
-\[Ahttps://www.linkedin.com/in/mohammed-anjumhire/]
+[https://www.linkedin.com/in/mohammed-anjumhire/]
 
